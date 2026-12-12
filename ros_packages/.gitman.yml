@@ -12,6 +12,18 @@ sources:
         target: mrs_multirotor_simulator
     scripts:
       - git submodule update --init --recursive
+  - repo: https://github.com/ctu-mrs/mrs_dynamics_simulator
+    name: mrs_dynamics_simulator
+    rev: ros2
+    type: git
+    params:
+    sparse_paths:
+      -
+    links:
+      - source: ''
+        target: mrs_dynamics_simulator
+    scripts:
+      - git submodule update --init --recursive
   - repo: https://github.com/ctu-mrs/mrs_uav_state_estimators.git
     name: mrs_uav_state_estimators
     rev: ros2
